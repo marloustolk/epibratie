@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Epibratie</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="icon" type="image/x-icon" href="./src/assets/epibratie.ico" />
+  </head>
+  <body>
+    <div class="progress-spinner">
+      <div class="loader"></div>
+    </div>
+    <div class="container">
+      <h2>
+        We zijn de website voor u aan het epibreren.<br />Even geduld a.u.b.<br />
+      </h2>
+      <button id="open-menu" aria-label="Menu openen">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M8 5v14l11-7z" fill="white" />
+        </svg>
+      </button>
+    </div>
+    <div id="side-menu" class="side-menu">
+      <button type="button" id="close-menu" class="close-btn">&times;</button>
+      <a href="https://epibratie.nl/solitaire/">Solitaire</a>
+      <a href="https://epibratie.nl/vormpuzzel/">Vormpuzzel</a>
+      <a href="https://epibratie.nl/irmpier/">Irmpier</a>
+      <button type="button" id="about-link" class="about-btn">Over</button>
+    </div>
+    <div id="modal" class="modal">
+      <div class="modal-mask">
+        <div class="modal-content">
+          <button type="button" id="close-modal" class="close-btn">
+            &times;
+          </button>
+          <h2>Epibratie</h2>
+          <p>Een website ontstaan uit pure verveling in coronatijd.</p>
+          <p>
+            Epibratie is een zelfverzonnen woord, maar gebaseerd op het
+            werkwoord epibreren:
+          </p>
+          <q
+            ><cite
+              ><a href="https://nl.wikipedia.org/wiki/Epibreren" target="_blank"
+                >Epibreren</a
+              >
+              is een Nederlands werkwoord dat in 1954 gepubliceerd werd door
+              Simon Carmiggelt. De betekenis is het verrichten van niet nader
+              gespecificeerd werk dat heel voornaam lijkt, maar desondanks
+              helemaal niets voorstelt. Degene die het woord gebruikt zegt
+              bijvoorbeeld op een vergadering dat hij een en ander gaat
+              epibreren en vertrouwt erop dat de overige aanwezigen dat voor
+              zoete koek slikken.</cite
+            ></q
+          >
+          <h3>Spelletjes</h3>
+          <ul>
+            <li>
+              <b>Solitaire</b>: Geboren uit het gemis van
+              <a
+                href="https://en.wikipedia.org/wiki/Microsoft_Solitaire"
+                target="_blank"
+                >het spel</a
+              >
+              dat al jaren niet meer standaard op Windows is geinstalleerd en
+              omdat je toch iets te doen moet hebben in de trein als je geen
+              internet hebt.
+            </li>
+            <li>
+              <b>Vormpuzzel</b>: Het idee kwam tijdens het spelen van het spel
+              <a
+                href="https://www.999games.nl/product/patchwork/8717249200291"
+                target="_blank"
+                >Patchwork</a
+              >
+              waar je ook een soort
+              <a href="https://nl.wikipedia.org/wiki/Tetris" target="_blank"
+                >Tetris</a
+              >
+              van kunt maken.
+            </li>
+            <li>
+              <b>Irmpier</b>: Een verzoek van vrienden, gebaseerd op het spel
+              <a
+                href="https://en.wikipedia.org/wiki/Snake_(1998_video_game)"
+                target="_blank"
+                >Snake</a
+              >
+              en Irma natuurlijk!
+            </li>
+          </ul>
+          <p>
+            <a
+              class="p-button-text p-button-lg"
+              href="https://github.com/marloustolk"
+              target="_blank"
+            >
+              <svg height="22" width="22">
+                <image
+                  height="22"
+                  width="22"
+                  href="./src/assets/github-svgrepo-com.svg"
+                />
+              </svg>
+              <small> Marlou Stolk</small>
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

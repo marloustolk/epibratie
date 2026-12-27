@@ -1,0 +1,219 @@
+* {
+  user-select: none;
+}
+
+body {
+  align-items: center;
+  background-position: center;
+  background-color: #400040;
+  background-image: url('./assets/epibreren.png');
+  background-repeat: no-repeat;
+  background-size: contain;
+  color: #fff;
+  display: flex;
+  font-family: Courier New,monospace;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  background: transparent;
+  display: block;
+  justify-content: center;
+  margin: auto;
+  text-align: center;
+  width: 80%;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: normal;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: Courier New,monospace;
+  padding: 0;
+}
+
+button#open-menu {
+  background: #23a493;
+  border-radius: 50px;
+  height: 42px;
+  width: 42px;
+}
+
+button#open-menu:hover {
+  background: #175f5f;
+}
+
+button#open-menu:active {
+  background: #124949;
+}
+
+.side-menu {
+  background-color: #111;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  left: 0;
+  overflow-x: hidden;
+  padding: 60px 0;
+  position: fixed;
+  top: 0;
+  transition: 0.3s;
+  width: 0;
+  z-index: 1;
+}
+
+.side-menu a,
+button.about-btn {
+  background: none;
+  color: #23a493;
+  display: block;
+  font-size: 22px;
+  padding: 8px 8px 8px 32px;
+  text-align: left;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+button.about-btn {
+  margin-top: auto;
+}
+
+.close-btn {
+  color: #23a493;
+  font-size: 36px;
+  margin-left: 50px;
+  position: absolute;
+  right: 25px;
+  top: 0;
+}
+
+.side-menu a:hover,
+.close-btn:hover,
+button.about-btn:hover {
+  color: #f1f1f1;
+}
+
+.modal {
+  display: none;
+}
+
+.modal-mask {
+  align-items: center;
+  background-color: rgba(0,0,0,0.6);
+  box-sizing: border-box;
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  left: 0px;
+  overflow-y: auto;
+  padding: 1rem;
+  position: fixed;
+  top: 0px;
+  width: 100%;
+  z-index: 2;
+}
+
+.modal-content {
+  background-color: #111111;
+  border: 1px solid #888;
+  box-sizing: border-box;
+  margin: auto;
+  overflow-y: auto;
+  padding: 20px;
+  width: 80%;
+}
+
+.modal-content a {
+  color: #23a493;
+  text-decoration: none;
+}
+
+.progress-spinner {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.loader {
+  animation:
+    mltShdSpin 1.7s infinite ease,
+    round 1.7s infinite ease;
+  border-radius: 50%;
+  font-size: 45px;
+  height: 1em;
+  overflow: hidden;
+  position: relative;
+  text-indent: -9999em;
+  transform: translateZ(0);
+  width: 1em;
+}
+
+@keyframes mltShdSpin {
+  0% {
+    box-shadow:
+      0 -0.83em 0 -0.4em,
+      0 -0.83em 0 -0.42em,
+      0 -0.83em 0 -0.44em,
+      0 -0.83em 0 -0.46em,
+      0 -0.83em 0 -0.477em;
+  }
+  5%,
+  95% {
+    box-shadow:
+      0 -0.83em 0 -0.4em,
+      0 -0.83em 0 -0.42em,
+      0 -0.83em 0 -0.44em,
+      0 -0.83em 0 -0.46em,
+      0 -0.83em 0 -0.477em;
+  }
+  10%,
+  59% {
+    box-shadow:
+      0 -0.83em 0 -0.4em,
+      -0.087em -0.825em 0 -0.42em,
+      -0.173em -0.812em 0 -0.44em,
+      -0.256em -0.789em 0 -0.46em,
+      -0.297em -0.775em 0 -0.477em;
+  }
+  20% {
+    box-shadow:
+      0 -0.83em 0 -0.4em,
+      -0.338em -0.758em 0 -0.42em,
+      -0.555em -0.617em 0 -0.44em,
+      -0.671em -0.488em 0 -0.46em,
+      -0.749em -0.34em 0 -0.477em;
+  }
+  38% {
+    box-shadow:
+      0 -0.83em 0 -0.4em,
+      -0.377em -0.74em 0 -0.42em,
+      -0.645em -0.522em 0 -0.44em,
+      -0.775em -0.297em 0 -0.46em,
+      -0.82em -0.09em 0 -0.477em;
+  }
+  100% {
+    box-shadow:
+      0 -0.83em 0 -0.4em,
+      0 -0.83em 0 -0.42em,
+      0 -0.83em 0 -0.44em,
+      0 -0.83em 0 -0.46em,
+      0 -0.83em 0 -0.477em;
+  }
+}
+
+@keyframes round {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

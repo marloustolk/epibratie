@@ -1,10 +1,6 @@
-# See http://help.github.com/ignore-files/ for more about ignoring files.
-
 # Compiled output
 /dist
 /tmp
-/out-tsc
-/bazel-out
 
 # Node
 /node_modules
@@ -15,10 +11,8 @@ yarn-error.log
 .idea/
 .project
 .classpath
-.c9/
 *.launch
 .settings/
-*.sublime-workspace
 .editorconfig
 
 # Visual Studio Code
@@ -28,15 +22,6 @@ yarn-error.log
 !.vscode/launch.json
 !.vscode/extensions.json
 .history/*
-
-# Miscellaneous
-/.angular/cache
-.sass-cache/
-/connect.lock
-/coverage
-/libpeerconnection.log
-testem.log
-/typings
 
 # System files
 .DS_Store
